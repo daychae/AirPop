@@ -1,6 +1,6 @@
 # AirPuff & AirPop
 
-**Blow with AirPuff. Pop with AirPop.**
+**Blow with AirPuff. Pop with AirPop. Pose for the photo.**
 
 AirPuff & AirPop is a two-device, no-touch bubble game. One player blows into an iPhone
 to fill the screen with bubbles; up to four hands in front of a Mac's camera
