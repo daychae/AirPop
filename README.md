@@ -1,11 +1,12 @@
 # AirPuff & AirPop
 
-**Blow with AirPuff. Pop with your hands.**
+**Blow with AirPuff. Pop with your hands on AirPop.**
 
 AirPuff & AirPop is a two-device, no-touch bubble game. One player blows into an iPhone
 to fill the screen with bubbles; up to four hands in front of a Mac's camera
-pinch them out of the air. At the end of the round, the game hands everyone a
-framed photo of themselves mid-play.
+pinch them out of the air. When the round ends, AirPop takes a photo of the
+players through the Mac's camera, bubbles and all, and hands everyone a framed
+keepsake of themselves mid-play.
 
 It is built entirely with Apple-native frameworks -- SwiftUI, SpriteKit,
 Vision, Core ML / Create ML, AVFoundation, Accelerate, and Network.framework --
