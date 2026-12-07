@@ -1,7 +1,7 @@
-# AirPop
+# AirPuff & AirPop
 
-AirPop is an Apple-native macOS bubble game controlled by an iPhone and up to
-four camera-tracked hands.
+AirPuff & AirPop is an Apple-native bubble game: AirPop on the Mac, controlled
+by AirPuff on an iPhone and up to four camera-tracked hands.
 
 **Blow with AirPuff. Pop with your hands.**
 
