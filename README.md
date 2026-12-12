@@ -32,6 +32,19 @@ Cafeteria, Pohang) — September 16–17, 2026.
 Visitors who had never seen the game walked up, blew into the iPhone and popped
 bubbles together, with no instructions.
 
+<img src="docs/images/exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
+
+**At the exhibition**
+
+<p>
+<img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac" width="49%">
+<img src="docs/images/exhibition/venue.jpg" alt="Visitors at CreateML ShowCase 2026 in the C5 Cafeteria" width="49%">
+</p>
+
+<!-- More photos: add to docs/images/exhibition/ and uncomment.
+<img src="docs/images/exhibition/sign.jpg" alt="ShowCase program sign listing AirPop" width="49%">
+-->
+
 ## User testing
 
 We ran user testing with **8 participants** and fixed what they ran into:
@@ -45,19 +58,6 @@ We ran user testing with **8 participants** and fixed what they ran into:
 Room noise was another finding: the breath threshold now calibrates to each
 room's background noise. Its known limit is that it responds to loudness, not to
 the sound of breathing itself, so a clap can pass as a breath.
-
-<img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac at the showcase" width="66%">
-
-<!-- More photos: add to docs/images/exhibition/ and uncomment.
-<img src="docs/images/exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
-
-**At the exhibition**
-
-<p>
-<img src="docs/images/exhibition/sign.jpg" alt="ShowCase program sign listing AirPop" width="49%">
-<img src="docs/images/exhibition/venue.jpg" alt="Visitors at the ShowCase in the C5 Cafeteria" width="49%">
-</p>
--->
 
 ## Features
 
