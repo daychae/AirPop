@@ -2,31 +2,88 @@
 
 **Blow with AirPuff. Pop with AirPop. Pose with the bubbles.**
 
-AirPuff & AirPop is a two-device, no-touch bubble game. One player blows into an iPhone
-to fill the screen with bubbles; up to four hands in front of a Mac's camera
-pinch them out of the air. When the round ends, AirPop takes a photo of the
-players through the Mac's camera, bubbles and all, and hands everyone a framed
-keepsake of themselves mid-play.
-
-It is built entirely with Apple-native frameworks -- SwiftUI, SpriteKit,
-Vision, Core ML / Create ML, AVFoundation, Accelerate, and Network.framework --
-and was designed to run at an exhibition booth, where the people playing have
-never seen it before and nobody reads instructions.
-
-<!-- Hero image: replace with a photo or GIF of people playing.
+<!-- HERO: add docs/images/hero.gif (people playing) and uncomment.
 ![Players pinching bubbles in front of the Mac](docs/images/hero.gif)
 -->
 
-## Contents
+A two-device, no-touch bubble game. Breath on an iPhone creates bubbles; up to
+four hands in front of a Mac's camera pinch them out of the air. When the round
+ends, AirPop takes a photo of the players, bubbles and all, and hands everyone a
+framed keepsake of themselves mid-play.
 
-- [Motivation](#motivation)
-- [How it works](#how-it-works)
-- [Screenshots](#screenshots)
-- [Setup on a new Mac and iPhone](#setup-on-a-new-mac-and-iphone)
-- [Technical reference](#technical-reference)
-- [Credits](#credits)
+- **Platform**: macOS (AirPop) + iOS (AirPuff)
+- **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
+- **Team**: Luke & Lauren
+- **Status**: Exhibited at CreateML ShowCase 2026 in September 2026. Not yet on the App Store; a release is planned.
+
+## Demo
+
+| Start screen | Gameplay | Result photo | AirPuff on iPhone |
+| --- | --- | --- | --- |
+| _coming soon_ | _coming soon_ | _coming soon_ | _coming soon_ |
+
+<!--
+| ![Start screen](docs/images/start.png) | ![Gameplay](docs/images/gameplay.png) | ![Result photo](docs/images/result.png) | ![AirPuff](docs/images/airpuff.png) |
+-->
+
+## Exhibition
+
+Shown at **CreateML ShowCase 2026** — Day 1, Wednesday, September 16, 2026,
+13:15–13:45, C5 Cafeteria. Visitors who had never seen the game walked up,
+blew into the iPhone and popped bubbles together, with no instructions.
+
+Before the showcase we ran user tests, iterated on the feedback and added new
+features; the booth-proofing in [Problems solved](#problems-solved-along-the-way)
+came out of that loop.
+
+<!-- Add photos to docs/images/exhibition/ and uncomment.
+<img src="docs/images/exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
+
+**At the exhibition**
+
+<p>
+<img src="docs/images/exhibition/sign.jpg" alt="ShowCase program sign listing AirPop" width="49%">
+<img src="docs/images/exhibition/venue.jpg" alt="Visitors at the ShowCase in the C5 Cafeteria" width="49%">
+</p>
+-->
+
+## Features
+
+| Feature | Description |
+| --- | --- |
+| Blow to create | AirPuff turns breath into bubbles. A soft blow releases a few slow bubbles; a hard blow up to eight per second |
+| Pinch to pop | Vision tracks up to four hands and a Create ML classifier recognises the pinch, so several people play at once |
+| No touch, no onboarding | One rule: "Blow to create. Pinch to pop." Auto-pauses when everyone leaves the frame; plays solo without an iPhone |
+| Result photo | The camera image and the real on-screen bubbles composited into a framed keepsake, in a circle or rounded-rect window |
+| 30-second rounds | Score, combo, bombs and four difficulty stages, with a saved high score |
+| Private by design | The iPhone sends only a number (blow strength 0–1), never audio. Photos are saved only when the player chooses |
+
+## Problems solved along the way
+
+### Pinches that registered only when fingers touched
+Vision normalizes each axis separately, so at 1280×720 a vertical gap measured
+1.78× larger than the same horizontal gap. Pinch gaps run mostly vertical and
+palm width mostly horizontal, which inflated the pinch ratio. Measuring every
+distance in units of image height fixed it.
+
+### Popping the wrong bubble
+Closing the fingers moves both fingertips, so the pointer drifted several bubble
+radii mid-pinch. Each hand's pointer is now held still while the fingers close.
+
+### A model that can actually be changed
+The pinch classifier is trained on a synthesized, labelled feature distribution
+(`Tools/PinchClassifierTools`) instead of recorded hands, so behavior is tuned in
+the training tool rather than in an opaque binary. Entry takes one frame and
+release two, with hysteresis, because a late pop feels broken.
+
+### A link that survives a busy venue
+Venue networks block Bonjour and phones auto-lock mid-round. AirPuff now keeps
+the screen awake, retries refused and dropped connections every second, ignores
+events from replaced sessions, and offers a direct-connect address shown on the
+Mac. Details in [Connection reliability](#connection-reliability).
 
 ## Motivation
+
 
 Most screen games ask you to touch glass or hold a controller. AirPop asks for
 two of the most basic things a body does -- breathing out and pinching -- and
@@ -145,22 +202,6 @@ circular and a rounded-rect window -- the player picks whichever one they
 like from thumbnails before saving. Everything in the frame is fixed art
 except the date, drawn fresh each time. Both results stay in memory; a file
 is written only when the player chooses **PNG 저장** (Save PNG).
-
-## Screenshots
-
-<!-- Add images to docs/images/ and uncomment each line. -->
-
-| Start screen | Gameplay | Result photo | AirPuff on iPhone |
-| --- | --- | --- | --- |
-| _coming soon_ | _coming soon_ | _coming soon_ | _coming soon_ |
-
-<!--
-| ![Start screen](docs/images/start.png) | ![Gameplay](docs/images/gameplay.png) | ![Result photo](docs/images/result.png) | ![AirPuff](docs/images/airpuff.png) |
--->
-
-<!-- Optional: a short demo video link.
-[Watch a 60-second demo](https://...)
--->
 
 ## Setup on a new Mac and iPhone
 
@@ -374,7 +415,7 @@ Assets/Sounds/ Game sound effects
 
 ## Credits
 
-Made by **L & L**.
+Made by **Luke & Lauren**.
 <!-- Day: replace with full names and roles, e.g.
 - Day Chae -- concept, design, iOS/macOS development
 - ... -- ...
