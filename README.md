@@ -2,9 +2,7 @@
 
 **Blow with AirPuff. Pop with AirPop. Pose with the bubbles.**
 
-<!-- HERO: add docs/images/hero.gif (people playing) and uncomment.
-![Players pinching bubbles in front of the Mac](docs/images/hero.gif)
--->
+![A player pinching bubbles at CreateML ShowCase 2026](docs/images/hero.gif)
 
 A two-device, no-touch bubble game. Breath on an iPhone creates bubbles; up to
 four hands in front of a Mac's camera pinch them out of the air. When the round
@@ -36,7 +34,9 @@ Before the showcase we ran user tests, iterated on the feedback and added new
 features; the booth-proofing in [Problems solved](#problems-solved-along-the-way)
 came out of that loop.
 
-<!-- Add photos to docs/images/exhibition/ and uncomment.
+<img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac at the showcase" width="66%">
+
+<!-- More photos: add to docs/images/exhibition/ and uncomment.
 <img src="docs/images/exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
 
 **At the exhibition**
