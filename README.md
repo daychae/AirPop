@@ -28,7 +28,7 @@ framed keepsake of themselves mid-play.
 ## Exhibition
 
 Shown at **CreateML ShowCase 2026**, Apple Developer Academy @ POSTECH (C5
-Cafeteria, Pohang) — September 16–17, 2026, 13:15–13:45; AirPop was on Day 1.
+Cafeteria, Pohang) — September 16–17, 2026.
 Visitors who had never seen the game walked up, blew into the iPhone and popped
 bubbles together, with no instructions.
 
@@ -67,7 +67,7 @@ the sound of breathing itself, so a clap can pass as a breath.
 | Pinch to pop | Vision tracks up to four hands and a Create ML classifier recognises the pinch, so several people play at once |
 | No touch, no onboarding | One rule: "Blow to create. Pinch to pop." Auto-pauses when everyone leaves the frame; plays solo without an iPhone |
 | Result photo | The camera image and the real on-screen bubbles composited into a framed keepsake, in a circle or rounded-rect window |
-| Photo Booth ending | A 5-second countdown and a screen flash capture the players with the live bubbles. The score is left out so the photo is a shared keepsake, not a record of performance |
+| Photo Booth ending | A 5-second countdown and a screen flash capture the players with the live bubbles |
 | Chain-popping clusters | Bubble clusters that pop in a chain, rewarding players who play together |
 | 30-second rounds | Score, combo, bombs and four difficulty stages, with a saved high score |
 | Private by design | The iPhone sends only a number (blow strength 0–1), never audio. Photos are saved only when the player chooses |
