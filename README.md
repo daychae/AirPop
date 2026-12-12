@@ -13,7 +13,7 @@ framed keepsake of themselves mid-play.
 - **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
 - **Team**: 2 people (Luke & Lauren) · Sep–Dec 2026
 - **Context**: Create ML Atelier tech session, Apple Developer Academy @ POSTECH, advised by Jason Lee (Researcher/Technology Mentor)
-- **Status**: Exhibited at CreateML ShowCase 2026 (September 16–17, 2026). Not yet on the App Store; a release is planned.
+- **Status**: Exhibited at CreateML ShowCase 2026 (Create ML Atelier), September 16–17, 2026. Not yet on the App Store; a release is planned.
 
 ## Demo
 
@@ -27,8 +27,9 @@ framed keepsake of themselves mid-play.
 
 ## Exhibition
 
-Shown at **CreateML ShowCase 2026**, Apple Developer Academy @ POSTECH (C5
-Cafeteria, Pohang) — September 16–17, 2026.
+Exhibited at **CreateML ShowCase 2026**, the exhibition of the Create ML
+Atelier tech session at Apple Developer Academy @ POSTECH (C5 Cafeteria,
+Pohang), September 16–17, 2026.
 Visitors who had never seen the game walked up, blew into the iPhone and popped
 bubbles together, with no instructions.
 
