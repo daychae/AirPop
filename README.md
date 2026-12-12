@@ -11,8 +11,9 @@ framed keepsake of themselves mid-play.
 
 - **Platform**: macOS (AirPop) + iOS (AirPuff)
 - **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
-- **Team**: Luke & Lauren
-- **Status**: Exhibited at CreateML ShowCase 2026 in September 2026. Not yet on the App Store; a release is planned.
+- **Team**: 2 people (Luke & Lauren) · Sep–Dec 2026
+- **Context**: Create ML Atelier tech session, Apple Developer Academy @ POSTECH, advised by Jason Lee (Researcher/Technology Mentor)
+- **Status**: Exhibited at CreateML ShowCase 2026 (September 16–17, 2026). Not yet on the App Store; a release is planned.
 
 ## Demo
 
@@ -26,13 +27,24 @@ framed keepsake of themselves mid-play.
 
 ## Exhibition
 
-Shown at **CreateML ShowCase 2026** — Day 1, Wednesday, September 16, 2026,
-13:15–13:45, C5 Cafeteria. Visitors who had never seen the game walked up,
-blew into the iPhone and popped bubbles together, with no instructions.
+Shown at **CreateML ShowCase 2026**, Apple Developer Academy @ POSTECH (C5
+Cafeteria, Pohang) — September 16–17, 2026, 13:15–13:45; AirPop was on Day 1.
+Visitors who had never seen the game walked up, blew into the iPhone and popped
+bubbles together, with no instructions.
 
-Before the showcase we ran user tests, iterated on the feedback and added new
-features; the booth-proofing in [Problems solved](#problems-solved-along-the-way)
-came out of that loop.
+## User testing
+
+We ran user testing with **8 participants** and fixed what they ran into:
+
+- **Missed pops on fast reaches.** Traced to lag from hand-tracking smoothing.
+  A first fix only helped partly, so we moved to adaptive smoothing and widened
+  the hit area from 1.18× to 1.4× the bubble radius.
+- **Countdowns that reset** whenever tracking dropped for a moment.
+- **Stutter during pops.** Effect nodes per pop cut from 11 to 7.
+
+Room noise was another finding: the breath threshold now calibrates to each
+room's background noise. Its known limit is that it responds to loudness, not to
+the sound of breathing itself, so a clap can pass as a breath.
 
 <img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac at the showcase" width="66%">
 
@@ -55,6 +67,8 @@ came out of that loop.
 | Pinch to pop | Vision tracks up to four hands and a Create ML classifier recognises the pinch, so several people play at once |
 | No touch, no onboarding | One rule: "Blow to create. Pinch to pop." Auto-pauses when everyone leaves the frame; plays solo without an iPhone |
 | Result photo | The camera image and the real on-screen bubbles composited into a framed keepsake, in a circle or rounded-rect window |
+| Photo Booth ending | A 5-second countdown and a screen flash capture the players with the live bubbles. The score is left out so the photo is a shared keepsake, not a record of performance |
+| Chain-popping clusters | Bubble clusters that pop in a chain, rewarding players who play together |
 | 30-second rounds | Score, combo, bombs and four difficulty stages, with a saved high score |
 | Private by design | The iPhone sends only a number (blow strength 0–1), never audio. Photos are saved only when the player chooses |
 
@@ -83,6 +97,8 @@ events from replaced sessions, and offers a direct-connect address shown on the
 Mac. Details in [Connection reliability](#connection-reliability).
 
 ## Motivation
+
+AirPuff & AirPop evolved from an early pixel-art bubble game.
 
 
 Most screen games ask you to touch glass or hold a controller. AirPop asks for
