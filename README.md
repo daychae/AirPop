@@ -7,7 +7,7 @@ four hands in front of a Mac's camera pinch them out of the air. When the round
 ends, AirPop takes a photo of the players, bubbles and all, and hands everyone a
 framed keepsake of themselves mid-play.
 
-![A player pinching bubbles at CreateML ShowCase 2026](docs/images/hero.gif)
+![A player pinching bubbles at CreateML ShowCase 2026](Exhibition/demo.gif)
 
 - **Platform**: macOS (AirPop) + iOS (AirPuff)
 - **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
@@ -22,7 +22,7 @@ framed keepsake of themselves mid-play.
 | _coming soon_ | _coming soon_ | _coming soon_ | _coming soon_ |
 
 <!--
-| ![Start screen](docs/images/start.png) | ![Gameplay](docs/images/gameplay.png) | ![Result photo](docs/images/result.png) | ![AirPuff](docs/images/airpuff.png) |
+| ![Start screen](Exhibition/start.png) | ![Gameplay](Exhibition/gameplay.png) | ![Result photo](Exhibition/result.png) | ![AirPuff](Exhibition/airpuff.png) |
 -->
 
 ## Exhibition
@@ -33,13 +33,15 @@ Pohang), September 16–17, 2026.
 Visitors who had never seen the game walked up, blew into the iPhone and popped
 bubbles together, with no instructions.
 
-<img src="docs/images/exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
+- Exhibition notes for this work: [Exhibition/README.md](Exhibition/README.md)
+
+<img src="Exhibition/poster.jpg" alt="CreateML ShowCase 2026 poster" width="360">
 
 **At the exhibition**
 
 <p>
-<img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac" width="49%">
-<img src="docs/images/exhibition/venue.jpg" alt="Visitors at CreateML ShowCase 2026 in the C5 Cafeteria" width="49%">
+<img src="Exhibition/photos/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac" width="49%">
+<img src="Exhibition/photos/venue.jpg" alt="Visitors at CreateML ShowCase 2026 in the C5 Cafeteria" width="49%">
 </p>
 
 ## User testing
