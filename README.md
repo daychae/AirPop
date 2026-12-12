@@ -11,7 +11,7 @@ framed keepsake of themselves mid-play.
 
 - **Platform**: macOS (AirPop) + iOS (AirPuff)
 - **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
-- **Team**: 2 people (Luke & Lauren) · Sep–Dec 2026
+- **Team**: 2 people (Lauren & Luke) · Sep–Dec 2026
 - **Context**: Create ML Atelier tech session, Apple Developer Academy @ POSTECH, advised by Jason Lee (Researcher/Technology Mentor)
 - **Status**: Exhibited at CreateML ShowCase 2026 (Create ML Atelier), September 16–17, 2026. Not yet on the App Store; a release is planned.
 
@@ -428,7 +428,7 @@ Assets/Sounds/ Game sound effects
 
 ## Credits
 
-Made by **Luke & Lauren**.
+Made by **Lauren & Luke**.
 <!-- Day: replace with full names and roles, e.g.
 - Day Chae -- concept, design, iOS/macOS development
 - ... -- ...
