@@ -2,12 +2,12 @@
 
 **Blow with AirPuff. Pop with AirPop. Pose with the bubbles.**
 
-![A player pinching bubbles at CreateML ShowCase 2026](docs/images/hero.gif)
-
 A two-device, no-touch bubble game. Breath on an iPhone creates bubbles; up to
 four hands in front of a Mac's camera pinch them out of the air. When the round
 ends, AirPop takes a photo of the players, bubbles and all, and hands everyone a
 framed keepsake of themselves mid-play.
+
+![A player pinching bubbles at CreateML ShowCase 2026](docs/images/hero.gif)
 
 - **Platform**: macOS (AirPop) + iOS (AirPuff)
 - **Tech**: SwiftUI · SpriteKit · Vision · Core ML / Create ML · AVFoundation · Accelerate · Network.framework
@@ -41,10 +41,6 @@ bubbles together, with no instructions.
 <img src="docs/images/exhibition/playtest.jpg" alt="A player blowing into AirPuff on an iPhone while pinching bubbles on the Mac" width="49%">
 <img src="docs/images/exhibition/venue.jpg" alt="Visitors at CreateML ShowCase 2026 in the C5 Cafeteria" width="49%">
 </p>
-
-<!-- More photos: add to docs/images/exhibition/ and uncomment.
-<img src="docs/images/exhibition/sign.jpg" alt="ShowCase program sign listing AirPop" width="49%">
--->
 
 ## User testing
 
